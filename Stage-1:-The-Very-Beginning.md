@@ -15,3 +15,5 @@ Using two binding, some wood, and some sticks, you can fashion a myriad of tools
 
 ![Making a wooden pickaxe](https://github.com/SyndicateMC/Syndictive-Modpack/assets/106001153/1fb12265-82d4-4414-b6e5-f3f43e112a41)
 > The recipe to make a wooden pickaxe; requires planks, sticks, and a binding. The binding in the example is canvas.
+
+All tools and weapons (aside from netherite and necromium tools and weapons) require bindings in the recipe. Be sure to stock up on them just in case you need to make some more tools!
