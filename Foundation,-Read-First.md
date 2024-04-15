@@ -2,9 +2,11 @@
 **Syndictive**, in the most simplest terms, is a modpack that offers a difficult spin on base Minecraft, with the promise of minimal handholding and good content. This wiki will hopefully provide an amount of guidance, especially with the large amount of changes to how it plays out, compared to vanilla Minecraft.
 
 ## Info on the Wiki
-The wiki will talk about the modpack as is, and will try to isolate this modpack from base Minecraft. Don't be confused when the wiki refers to gold tools as "iron tier" without it explicitly saying that the modpack changes it to be that way.
+The wiki will talk about the modpack as is, and will try to isolate this modpack from base Minecraft. Don't be confused when the wiki refers to gold tools as "iron tier" without it explicitly saying that the modpack changes it to be that way. The wiki will not fully explain things but give good pointers.
 
 The wiki will be divided up into sections based on the stages of progression in the modpack.
+
+And no, I do not believe that using a wiki is a crutch, or if it counts as handholding. Especially if people are completely lost in what they need to do, in order to progress.
 
 ## Defining Features
 This section will clarify some features that this modpack changes, and should be disassociated from the actual wiki, before you start reading the actual wiki. There will be some parts left vague, as you should read the main wiki after this to really get all the info you need.
