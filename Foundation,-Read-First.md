@@ -19,7 +19,7 @@ Another things you may realize is the minimal amount of information the `F3` thi
 These are some things that you'll notice from the start, but all of these issues can be countered and mitigated as you progress.
 
 ### Caves are Scary
-Caves and, by association, mobs are more difficult. Although caves do mitigate high temperatures (cave insulation), they are filled with many threats. Zombie, Skeleton, Creeper, and Spider mobs (this includes variants) now have an improved AI; look at the [Big Brain mod page](https://www.curseforge.com/minecraft/mc-mods/big-brain) for more info. Mobs can now easily swarm you and take you down, which makes caves very formidable (due to the amount of mobs and your naturally reduced health).
+Caves and, by association, mobs are more difficult. Although caves do mitigate high temperatures (cave insulation), they are filled with many threats. Zombie, Skeleton, Creeper, and Spider mobs (this includes variants) now have an improved AI; look at the [**Big Brain** mod page](https://www.curseforge.com/minecraft/mc-mods/big-brain) for more info. Mobs can now easily swarm you and take you down, which makes caves very formidable (due to the amount of mobs and your naturally reduced health).
 
 There are also some additional variants of the Creeper, exclusive to caves. Deepers are Creepers with a higher health pool and a larger explosion radius, if you get caught off guard by one of these, expect you to die. Speaking of getting caught off guard and impending death, Peepers are a swarming, stalking variant of the Creeper that will charge at you when not actively being stared down. Peepers only spawn *deep* underground, so don't expect any in your early endeavors.
 
