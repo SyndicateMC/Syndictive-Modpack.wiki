@@ -12,7 +12,7 @@ And no, I do not believe that using a wiki is a crutch, or if it counts as handh
 This section will clarify some features that this modpack changes, and should be disassociated from the actual wiki, before you start reading the actual wiki. There will be some parts left vague, as you should read the main wiki after this to really get all the info you need.
 
 ### No Handholding (Difficulty Tweak)
-This modpack does hold your hand through things, its meant to be difficult. Right off the bat you'll realize that you start with 5 max hearts, have a thirst bar above your hunger bar, and a little temperature doodad in the center of your hotbar. These are some things you will also have to pay attention to along with your hunger.
+This modpack does *not* hold your hand through things, its meant to be difficult. Right off the bat you'll realize that you start with 5 max hearts, have a thirst bar above your hunger bar, and a little temperature doodad in the center of your hotbar. These are some things you will also have to pay attention to along with your hunger.
 
 Your thirst bar is able to be refilled by consuming items that have a hydration value (fruits, drink items, ice cubes, etc.). More info on the [**Thirst Was Taken** wiki](https://github.com/ghen-git/Thirst-Mod/wiki).
 
