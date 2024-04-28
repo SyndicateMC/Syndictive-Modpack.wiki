@@ -14,8 +14,11 @@ But canvas, on the other hand, is obtained by crafting four straw together. And 
 Using two binding, some wood, and some sticks, you can fashion a myriad of tools. I'd recommend making a pickaxe and an axe first, as you are going to need to break blocks faster if you want to progress, well, fast.
 
 ![Making a wooden pickaxe](https://github.com/SyndicateMC/Syndictive-Modpack/assets/106001153/1fb12265-82d4-4414-b6e5-f3f43e112a41)
-> The recipe to make a wooden pickaxe; requires planks, sticks, and a binding. The binding in the example is canvas.
+> The recipe to make a wooden pickaxe; requires planks, sticks, and binding. The binding in the example is canvas.
 
-All tools and weapons (aside from netherite and necromium tools and weapons) require bindings in the recipe. Be sure to stock up on them just in case you need to make some more tools!
+All tools and weapons (aside from netherite and necromium tools and weapons) require binding in the recipe. Be sure to stock up on them just in case you need to make some more tools!
 
 ## Time to Mine
+Mining is fairly simple. Just go and dig! Look for exposed bits of stone or go out of your way you make your owns mines!
+
+After you obtain enough stone, make a furnace and a stone pickaxe. The stone pickaxe is made the same way as the wooden pickaxe, just instead of wood, its stone. Then, use your stone pickaxe to mine iron and copper ore (you are going to need both, for vastly different things).
